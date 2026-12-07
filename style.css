@@ -1,0 +1,198 @@
+
+/* Mengatur tampilan dasar seluruh halaman */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Mengatur warna latar belakang website */
+body {
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* Mengatur bagian header */
+header {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 25px;
+    border-bottom: 3px solid #238b45;
+}
+
+/* Mengatur judul header */
+header h2 {
+    color: #238b45;
+    margin-bottom: 8px;
+}
+
+/* Mengatur kontainer utama */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+/* Mengatur judul setiap bagian */
+h3 {
+    margin: 20px 0;
+    color: #238b45;
+}
+
+/* Mengatur form input */
+form {
+    max-width: 450px;
+    margin: 20px auto 35px;
+}
+
+/* Mengatur label input */
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* Mengatur kotak input */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Mengatur tombol tambah data */
+button, .btn {
+    display: inline-block;
+    background-color: #238b45;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 5px;
+    margin-top: 15px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Memberikan efek ketika tombol disentuh */
+button:hover, .btn:hover {
+    background-color: #176b33;
+}
+
+/* Mengatur tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* Mengatur judul dan isi tabel */
+th, td {
+    border: 1px solid #ddd;
+    padding: 11px;
+    text-align: center;
+}
+
+/* Mengatur warna judul tabel */
+th {
+    background-color: #238b45;
+    color: white;
+}
+
+/* Mengatur warna baris tabel */
+tr:nth-child(even) {
+    background-color: #f2f7f3;
+}
+
+/* Mengatur status lulus */
+.lulus {
+    color: green;
+    font-weight: bold;
+}
+
+/* Mengatur status tidak lulus */
+.tidak-lulus {
+    color: red;
+    font-weight: bold;
+}
+
+/* Mengatur bagian statistik */
+.statistik {
+    background-color: #eaf5ed;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+/* Mengatur jarak antar informasi statistik */
+.statistik p {
+    margin: 8px 0;
+}
+
+/* Mengatur tabel agar bisa digeser di layar kecil */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+/* Mengatur tampilan pada layar HP */
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+        padding: 12px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
+
+
+/* Mengatur identitas sekolah */
+.identitas-sekolah {
+    background-color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin: 20px auto;
+    width: 90%;
+}
+
+/* Mengatur ukuran logo sekolah */
+.logo-sekolah {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+/* Mengatur judul aplikasi */
+.identitas-sekolah h2 {
+    font-size: 20px;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+/* Mengatur nama sekolah */
+.identitas-sekolah h3 {
+    font-size: 17px;
+    color: #333;
+    margin: 5px 0;
+}
+
+/* Mengatur alamat sekolah */
+.identitas-sekolah p {
+    font-size: 12px;
+    color: #555;
+    margin: 8px 0 15px;
+}
+
+/* Mengatur garis pembatas */
+.identitas-sekolah hr {
+    border: none;
+    border-top: 2px solid #333;
+}
